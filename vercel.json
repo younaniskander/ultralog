@@ -1,0 +1,6 @@
+{
+  "buildCommand": "pnpm --dir client install --frozen-lockfile && pnpm --dir client run build",
+  "outputDirectory": "client/dist",
+  "installCommand": "pnpm install --frozen-lockfile",
+  "framework": "vite"
+}
